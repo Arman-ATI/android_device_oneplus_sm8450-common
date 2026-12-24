@@ -12,12 +12,4 @@
             <instance>qccsyshal</instance>
         </interface>
     </hal>
-    <hal format="aidl">
-        <name>android.se.omapi</name>
-        <version>1</version>
-        <interface>
-            <name>ISecureElementService</name>
-            <instance>default</instance>
-        </interface>
-    </hal>
 </manifest>
